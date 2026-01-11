@@ -1,0 +1,10 @@
+admin
+root
+user
+kali
+msfadmin
+service
+guest
+ftp
+test
+operator
